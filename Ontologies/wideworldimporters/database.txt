@@ -1,2 +1,5 @@
 postgres/wideworldimporters
 sqlserver/wideworldimporters
+mariadb/wideworldimporters
+mysql/wideworldimporters
+firebird/wideworldimporters

@@ -19,6 +19,9 @@ ghcr.io/stewartscottrogers/scowl-nest:mysql-sakila-afbcd0fd2aa2
 ghcr.io/stewartscottrogers/scowl-nest:firebird-adventureworks-2062cd6acecf
 ghcr.io/stewartscottrogers/scowl-nest:mariadb-adventureworks-ec3a3bb95b86
 ghcr.io/stewartscottrogers/scowl-nest:mysql-adventureworks-f83b0e9de555
+ghcr.io/stewartscottrogers/scowl-nest:firebird-wideworldimporters-8a29098a9895
+ghcr.io/stewartscottrogers/scowl-nest:mariadb-wideworldimporters-e9770839c50e
+ghcr.io/stewartscottrogers/scowl-nest:mysql-wideworldimporters-7ebdfdbcae6c
 ghcr.io/stewartscottrogers/scowl-nest:postgres-airline-041c4f16d9b6
 ghcr.io/stewartscottrogers/scowl-nest:postgres-chinook-7948d9a64b4c
 ghcr.io/stewartscottrogers/scowl-nest:postgres-contoso-29110457efcc

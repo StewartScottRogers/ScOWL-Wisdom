@@ -55,6 +55,9 @@
     <Project Path="Tests/Sakila.Postgres/Sakila.Postgres.csproj" />
     <Project Path="Tests/Sakila.SqlServer/Sakila.SqlServer.csproj" />
     <Project Path="Tests/Sakila.Sqlite/Sakila.Sqlite.csproj" />
+    <Project Path="Tests/WideWorldImporters.Firebird/WideWorldImporters.Firebird.csproj" />
+    <Project Path="Tests/WideWorldImporters.MariaDb/WideWorldImporters.MariaDb.csproj" />
+    <Project Path="Tests/WideWorldImporters.MySql/WideWorldImporters.MySql.csproj" />
     <Project Path="Tests/WideWorldImporters.Postgres/WideWorldImporters.Postgres.csproj" />
     <Project Path="Tests/WideWorldImporters.SqlServer/WideWorldImporters.SqlServer.csproj" />
   </Folder>

@@ -38,6 +38,9 @@
   <Project Path="Sakila.Postgres/Sakila.Postgres.csproj" />
   <Project Path="Sakila.SqlServer/Sakila.SqlServer.csproj" />
   <Project Path="Sakila.Sqlite/Sakila.Sqlite.csproj" />
+  <Project Path="WideWorldImporters.Firebird/WideWorldImporters.Firebird.csproj" />
+  <Project Path="WideWorldImporters.MariaDb/WideWorldImporters.MariaDb.csproj" />
+  <Project Path="WideWorldImporters.MySql/WideWorldImporters.MySql.csproj" />
   <Project Path="WideWorldImporters.Postgres/WideWorldImporters.Postgres.csproj" />
   <Project Path="WideWorldImporters.SqlServer/WideWorldImporters.SqlServer.csproj" />
 </Solution>
