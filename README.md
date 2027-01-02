@@ -26,4 +26,4 @@ The databases themselves are in [ScOWL-Nest](https://github.com/StewartScottRoge
 
 The [live task board](https://stewartscottrogers.github.io/ScOWL-Wisdom/) shows the work, the audit findings and the gaps.
 
-[MIT licence](LICENSE.txt).
+[MIT licence](LICENSE.txt). The hook files copied into `compat/` and `hooks/` are Apache 2.0, as their `NOTICE.md` says.
