@@ -71,6 +71,13 @@ The tests use what is published: the ScOWL package and ScOWL-Nest's packages (ve
 
 Work is tracked under `Tasks/`, one Markdown file for each task, and its folder is its status. Read `.claude/skills/task-board/SKILL.md` before you create, move or edit a task, and move tasks only with its script. What is found wrong goes in `Audit/Findings`, and what cannot be done yet in `Gap/Findings`; their READMEs say how. The [live board](https://stewartscottrogers.github.io/ScOWL-Wisdom/) shows all three.
 
+## The session-start hook
+
+It runs `Messages/messages.sh sync` behind AgentJig.Claude's front door (`compat/door.js`), and needs Node.js. `compat/` and
+`hooks/session-sync/` are copies: change them there and install them again with its `compat/install.js`; only `test-here.js`
+is ours. Check it with `node compat/kit.js --all hooks` and `node --test hooks/session-sync/test-here.js`. To turn it off,
+see `hooks/session-sync/README.md`.
+
 ## Titles
 
 The main agent is the **ScOWL-Wisdom Software Engineer** and signs its messages and reports with that title. A subagent (`.claude/agents/`) signs with its own: the **ScOWL-Wisdom Answer Checker** reviews ontologies and answers, the **ScOWL-Wisdom Database Tester** runs the tests on the databases, and the **ScOWL-Wisdom Troubleshooter** is started only when work here is stuck. Commit messages may name the title.
