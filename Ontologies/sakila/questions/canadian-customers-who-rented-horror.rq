@@ -1,0 +1,7 @@
+# Which customers in Canada have rented a horror film?
+PREFIX sk: <http://example.com/sakila/>
+SELECT ?first ?last WHERE {
+  ?customer a sk:Customer ; sk:firstName ?first ; sk:lastName ?last ;
+            sk:hasAddress/sk:inCity/sk:inCountry/sk:name "Canada"
+  FILTER EXISTS { ?rental sk:rentedBy ?customer ; sk:ofCopy/sk:copyOf/sk:inCategory/sk:name "Horror" }
+} ORDER BY ?last ?first

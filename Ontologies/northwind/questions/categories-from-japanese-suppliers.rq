@@ -1,0 +1,5 @@
+# Which categories of product do the suppliers in Japan supply?
+PREFIX nw: <http://example.com/northwind/>
+SELECT DISTINCT ?category WHERE {
+  ?supplier a nw:Supplier ; nw:country "Japan" ; ^nw:suppliedBy/nw:inCategory/nw:name ?category
+} ORDER BY ?category

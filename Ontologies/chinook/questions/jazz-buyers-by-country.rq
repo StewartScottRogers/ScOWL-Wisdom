@@ -1,0 +1,6 @@
+# How many customers in each country have bought a jazz track?
+PREFIX ch: <http://example.com/chinook/>
+SELECT ?country (COUNT(*) AS ?customers) WHERE {
+  ?customer a ch:Customer ; ch:country ?country
+  FILTER EXISTS { ?sale ch:onInvoice/ch:billedTo ?customer ; ch:sold/ch:genre/ch:name "Jazz" }
+} GROUP BY ?country ORDER BY DESC(?customers) ?country

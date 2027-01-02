@@ -1,0 +1,6 @@
+# Which customers in Germany have bought seafood?
+PREFIX nw: <http://example.com/northwind/>
+SELECT ?name WHERE {
+  ?customer a nw:Customer ; nw:name ?name ; nw:country "Germany"
+  FILTER EXISTS { ?line nw:partOf/nw:placedBy ?customer ; nw:product/nw:inCategory/nw:name "Seafood" }
+} ORDER BY ?name

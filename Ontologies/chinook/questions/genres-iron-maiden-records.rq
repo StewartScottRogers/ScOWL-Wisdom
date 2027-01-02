@@ -1,0 +1,5 @@
+# In which genres does Iron Maiden have tracks?
+PREFIX ch: <http://example.com/chinook/>
+SELECT DISTINCT ?genre WHERE {
+  ?artist a ch:Artist ; ch:name "Iron Maiden" ; ^ch:madeBy/^ch:onAlbum/ch:genre/ch:name ?genre
+} ORDER BY ?genre
